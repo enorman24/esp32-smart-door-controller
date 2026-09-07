@@ -28,12 +28,6 @@ Arduino framework.
 - Motor
 - Motion Sensor
 
-
-## Demo
-
-
-
-
 ## Documentation
 https://docs.espressif.com/projects/esp-idf/en/v5.5.1/esp32s3/get-started/index.html
 
