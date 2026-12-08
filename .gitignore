@@ -41,3 +41,6 @@ Doxyfile
 
 # debug information files
 *.dwo
+
+# Local diagram toolchain
+.venv/
